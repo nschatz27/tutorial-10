@@ -66,15 +66,15 @@ function calWeekdayRow() {
    // Array of weekday abbreviations
    var dayName = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
    var rowHTML = "<tr>";
-}
 
-// Look through the dayName array
+   // Look through the dayName array
 for (var i = 0; i <dayName.length; i++) {
    rowHTML += "<th class='calendar_weekdays'>" + dayName[i] + "</th>";
 }
 
 rowHTML += "</tr>";
 return rowHTML;
+}
 
 // Function to calculate number of days this month
 function daysInMonth(calDate) {
